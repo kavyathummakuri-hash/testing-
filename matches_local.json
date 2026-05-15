@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "case": {
+      "id": 1,
+      "title": "\ud83d\udcf1 Mobile Phone Sale",
+      "facts": "Sold phone \u20b95000, paid \u20b92000, refuses \u20b93000",
+      "act": "Contract Act",
+      "level": 1
+    },
+    "plaintiff_id": 1,
+    "defendant_id": 2,
+    "plaintiff_name": "123",
+    "defendant_name": "234",
+    "court_level": 1,
+    "current_step": 8,
+    "completed_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "submissions": {
+      "1": {
+        "Plaintiff": "jwhshiehyldhxgiu"
+      },
+      "2": {
+        "Defendant": "jghfcubg bccrucyryn8cirhdxuiy23irugduygewwgdwugrwYGG"
+      },
+      "3": {},
+      "4": {
+        "Plaintiff": "BDXIUH3IUOXHIU3HROIHDOIHFDIHOIDH"
+      },
+      "5": {
+        "Defendant": "HIQWUDGIYRN8YB9XRBYWUYROI"
+      },
+      "6": {
+        "Plaintiff": "JKEDCEKNCHIU4Y8IRCHF84OTHOU34O1UO9U iurhiugfhuuihgiuhoigjoijjoigjoihgihrgiohroighihoihboihoti"
+      },
+      "7": {
+        "Defendant": "uihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhi"
+      }
+    },
+    "video_scores": {},
+    "verdict": "123",
+    "video_room_url": null
+  },
+  {
+    "id": 2,
+    "case": {
+      "id": 4,
+      "title": "\ud83c\udd95 Fresh Matter",
+      "facts": "New legal dispute",
+      "act": "General Law",
+      "level": 1
+    },
+    "plaintiff_id": 2,
+    "defendant_id": 1,
+    "plaintiff_name": "234",
+    "defendant_name": "123",
+    "court_level": 1,
+    "current_step": 8,
+    "completed_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "submissions": {
+      "1": {
+        "Plaintiff": "gjhjbvuttttttttttttttt,bgggggggggggggg"
+      },
+      "2": {
+        "Defendant": "tuyubbbbbbbbbbbbbbbbbbbbbbbbbbgyyyyyyyyyyyyyyyyyyyyjjjjjjjjjjjjjjjjjjjjjjbh"
+      },
+      "3": {},
+      "4": {
+        "Plaintiff": "uiHQJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJCAWk"
+      },
+      "5": {
+        "Defendant": "USXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXC EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEwbhdc "
+      },
+      "6": {
+        "Plaintiff": "gswedyyyyyyyyyyyyyyyyyfvjgdgigcsuuuuuuuuuuuuuuuuuuuuuuuuudkbjdc sgfuyewgfycgjdsbcygweifcvcuegfugwufgwgfuhufgjkjhgfsgjckgckhccbfgffhjjhfbmc"
+      },
+      "7": {
+        "Defendant": "uidwgdggggggwqycon"
+      }
+    },
+    "video_scores": {},
+    "verdict": "234",
+    "video_room_url": null
+  },
+  {
+    "id": 3,
+    "case": {
+      "id": 4,
+      "title": "\ud83c\udd95 Fresh Matter",
+      "facts": "New legal dispute",
+      "act": "General Law",
+      "level": 1
+    },
+    "plaintiff_id": 2,
+    "defendant_id": 1,
+    "plaintiff_name": "234",
+    "defendant_name": "123",
+    "court_level": 1,
+    "current_step": 1,
+    "completed_steps": [],
+    "submissions": {
+      "1": {},
+      "2": {},
+      "3": {},
+      "4": {},
+      "5": {},
+      "6": {},
+      "7": {}
+    },
+    "video_scores": {},
+    "verdict": null,
+    "video_room_url": null
+  }
+]

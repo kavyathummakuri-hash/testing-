@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "case": {
+      "id": 2,
+      "title": "Rent Increase Dispute",
+      "facts": "Tenant (Plaintiff) entered into an 11‑month rent agreement for ₹10,000 per month. After 5 months, the landlord (Defendant) demanded ₹15,000 per month, citing rising market rates. The tenant refused and continued paying ₹10,000. The landlord claims the agreement allowed revision with one month's notice; the tenant says the agreement fixed the rent for the entire period. Both have a signed copy but dispute its interpretation. The court must determine the lawful rent for the remaining months.",
+      "level": 1,
+      "taken": false
+    },
+    "plaintiff_id": 1,
+    "defendant_id": 2,
+    "plaintiff_name": "123",
+    "defendant_name": "234",
+    "court_level": 1,
+    "current_step": 5,
+    "completed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "submissions": {
+      "1": {
+        "Plaintiff": {
+          "data": {
+            "court_name": "",
+            "suit_number": "",
+            "plaintiff_name": "",
+            "defendant_name": "",
+            "cause_of_action": "",
+            "limitation": "",
+            "valuation": "",
+            "prayer": "",
+            "verification": ""
+          },
+          "file": null
+        }
+      },
+      "2": {
+        "Defendant": {
+          "data": {
+            "preliminary_objects": "",
+            "denials": "",
+            "admissions": "",
+            "counter_claims": "",
+            "verification": ""
+          },
+          "file": null
+        }
+      },
+      "3": {},
+      "4": {
+        "Plaintiff": {
+          "data": {
+            "witness": "gfiughoih",
+            "exhibits": "ghoigiluoiu9pu",
+            "affidavit": "uguyyo8y98"
+          }
+        }
+      },
+      "5": {},
+      "6": {},
+      "7": {},
+      "8": {}
+    },
+    "video_scores": {},
+    "verdict": null,
+    "video_url": null
+  },
+  {
+    "id": 2,
+    "case": {
+      "id": 1,
+      "title": "Mobile Phone Sale Dispute",
+      "facts": "Ramesh (Plaintiff) claims that on 15th May 2024, he sold his mobile phone to Suresh (Defendant) for ₹5,000. Ramesh states that Suresh paid ₹2,000 immediately and took the phone, promising to pay the remaining ₹3,000 by 1st June. Suresh denies any outstanding balance, arguing that the phone had a pre‑existing defect – a cracked screen – which was not disclosed. He also contends that Ramesh orally agreed to accept ₹2,000 as full and final payment. No written agreement exists. The court must decide whether a valid contract was formed and what amount, if any, is due.",
+      "level": 1,
+      "taken": false
+    },
+    "plaintiff_id": 1,
+    "defendant_id": 1,
+    "plaintiff_name": "123",
+    "defendant_name": "123",
+    "court_level": 1,
+    "current_step": 1,
+    "completed": [],
+    "submissions": {
+      "1": {},
+      "2": {},
+      "3": {},
+      "4": {},
+      "5": {},
+      "6": {},
+      "7": {},
+      "8": {}
+    },
+    "video_scores": {},
+    "verdict": null,
+    "video_url": null,
+    "cross_score": null
+  }
+]

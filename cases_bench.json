@@ -1,0 +1,286 @@
+[
+  {
+    "id": 1,
+    "title": "Mobile Phone Sale Dispute",
+    "facts": "Ramesh (Plaintiff) claims that on 15th May 2024, he sold his mobile phone to Suresh (Defendant) for ₹5,000. Ramesh states that Suresh paid ₹2,000 immediately and took the phone, promising to pay the remaining ₹3,000 by 1st June. Suresh denies any outstanding balance, arguing that the phone had a pre‑existing defect – a cracked screen – which was not disclosed. He also contends that Ramesh orally agreed to accept ₹2,000 as full and final payment. No written agreement exists. The court must decide whether a valid contract was formed and what amount, if any, is due.",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 2,
+    "title": "Rent Increase Dispute",
+    "facts": "Tenant (Plaintiff) entered into an 11‑month rent agreement for ₹10,000 per month. After 5 months, the landlord (Defendant) demanded ₹15,000 per month, citing rising market rates. The tenant refused and continued paying ₹10,000. The landlord claims the agreement allowed revision with one month's notice; the tenant says the agreement fixed the rent for the entire period. Both have a signed copy but dispute its interpretation. The court must determine the lawful rent for the remaining months.",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 3,
+    "title": "Theft of Bicycle (IPC 379)",
+    "facts": "On 20th April, the accused (Defendant) was seen near the complainant's (Plaintiff) bicycle parked outside a shop. The complainant alleges the accused cut the lock and rode away. The accused claims he found the bicycle abandoned and was taking it to a police station. No eyewitness except a bystander who cannot identify who cut the lock. The bicycle's value is ₹5,000. The court must decide whether the accused had dishonest intention, constituting theft under IPC 379.",
+    "level": 2,
+    "taken": true
+  },
+  {
+    "id": 4,
+    "title": "New Matter 4",
+    "facts": "Detailed neutral facts here (approx 120 words). Both parties have equal opportunity...",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 5,
+    "title": "New Matter 5",
+    "facts": "Neutral facts to be described (approx 120 words). Both parties have equal opportunity.",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 6,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12‑month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": true
+  },
+  {
+    "id": 7,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12‑month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 8,
+    "title": "Vehicle Accident (Motor Vehicles Act)",
+    "facts": "Plaintiff’s car was rear‑ended by Defendant’s truck at a traffic signal. Plaintiff sustained whiplash and his car was damaged. Defendant claims the car unexpectedly reversed into the truck. There is no CCTV footage, but two eyewitnesses give conflicting accounts. Police report favours the plaintiff. The court must decide liability and compute compensation for injury and repair costs.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 9,
+    "title": "Divorce on Grounds of Cruelty",
+    "facts": "Wife (Plaintiff) filed for divorce after 3 years of marriage, alleging mental and physical cruelty by Husband (Defendant). She claims he assaulted her during arguments and constantly accused her of infidelity. Husband denies all allegations and says the wife is trying to extort money for a false case. The couple has a 2‑year‑old child. The court must decide if cruelty is established and whether custody should be granted, along with maintenance.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 10,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post‑dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 11,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post‑dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 12,
+    "title": "Labour Dispute – Wrongful Termination",
+    "facts": "Plaintiff was employed as a manager in Defendant's company for 8 years. He was terminated without notice, citing gross misconduct. Plaintiff claims the real reason was his union activities. He seeks reinstatement and back wages. Defendant contends that Plaintiff misappropriated company funds (₹50,000). The audit report is inconclusive. Court must determine if termination was justified.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 13,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12‑month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 14,
+    "title": "Divorce on Grounds of Cruelty",
+    "facts": "Wife (Plaintiff) filed for divorce after 3 years of marriage, alleging mental and physical cruelty by Husband (Defendant). She claims he assaulted her during arguments and constantly accused her of infidelity. Husband denies all allegations and says the wife is trying to extort money for a false case. The couple has a 2-year-old child. The court must decide if cruelty is established and whether custody should be granted, along with maintenance.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 15,
+    "title": "Consumer Complaint – Defective Product",
+    "facts": "Plaintiff bought a washing machine for ₹25,000. It stopped working after 2 months. Despite several complaints, the dealer (Defendant) refused to repair or replace, citing misuse. Plaintiff claims manufacturing defect and seeks refund plus compensation. Defendant has no independent expert report. The consumer court must decide if the product suffers from inherent defect and what relief is appropriate.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 16,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 17,
+    "title": "Vehicle Accident (Motor Vehicles Act)",
+    "facts": "Plaintiff’s car was rear-ended by Defendant’s truck at a traffic signal. Plaintiff sustained whiplash and his car was damaged. Defendant claims the car unexpectedly reversed into the truck. There is no CCTV footage, but two eyewitnesses give conflicting accounts. Police report favours the plaintiff. The court must decide liability and compute compensation for injury and repair costs.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 18,
+    "title": "Partnership Dispute – Dissolution",
+    "facts": "Plaintiff and Defendant were partners in a retail business for 5 years, sharing profits equally. Plaintiff alleges Defendant misrepresented accounts and siphoned profits. Defendant claims Plaintiff has not contributed his share of capital. Both want dissolution but disagree on asset valuation. The partnership deed is silent on dispute resolution. Court must order dissolution, appoint an auditor, and decide distribution of assets.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 19,
+    "title": "Writ of Mandamus – Government Inaction",
+    "facts": "Petitioner applied for a passport renewal 6 months ago. The Passport Office (Respondent) has not processed it despite reminders and no deficiency in documents. Petitioner has travel plans abroad and faces loss of opportunity. Respondent cites internal delays and shortage of staff. The High Court must decide whether the inaction is arbitrary and if mandamus should issue to compel decision within a fixed time.",
+    "level": 5,
+    "taken": false
+  },
+  {
+    "id": 20,
+    "title": "Labour Dispute – Wrongful Termination",
+    "facts": "Plaintiff was employed as a manager in Defendant's company for 8 years. He was terminated without notice, citing gross misconduct. Plaintiff claims the real reason was his union activities. He seeks reinstatement and back wages. Defendant contends that Plaintiff misappropriated company funds (₹50,000). The audit report is inconclusive. Court must determine if termination was justified.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 21,
+    "title": "Intellectual Property – Trademark Infringement",
+    "facts": "Plaintiff owns a registered trademark 'StarTech' for electronics. Defendant started using 'StarTec' for similar products, causing confusion among customers. Plaintiff claims infringement and seeks injunction and damages. Defendant argues that the names are phonetically distinct and that they have used the mark in good faith for five years without objection. Both parties have produced sales figures and customer complaints. Court must decide likelihood of confusion.",
+    "level": 5,
+    "taken": false
+  },
+  {
+    "id": 22,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12-month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 23,
+    "title": "Labour Dispute – Wrongful Termination",
+    "facts": "Plaintiff was employed as a manager in Defendant's company for 8 years. He was terminated without notice, citing gross misconduct. Plaintiff claims the real reason was his union activities. He seeks reinstatement and back wages. Defendant contends that Plaintiff misappropriated company funds (₹50,000). The audit report is inconclusive. Court must determine if termination was justified.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 24,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 25,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12-month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 26,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 27,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 28,
+    "title": "Labour Dispute – Wrongful Termination",
+    "facts": "Plaintiff was employed as a manager in Defendant's company for 8 years. He was terminated without notice, citing gross misconduct. Plaintiff claims the real reason was his union activities. He seeks reinstatement and back wages. Defendant contends that Plaintiff misappropriated company funds (₹50,000). The audit report is inconclusive. Court must determine if termination was justified.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 29,
+    "title": "Intellectual Property – Trademark Infringement",
+    "facts": "Plaintiff owns a registered trademark 'StarTech' for electronics. Defendant started using 'StarTec' for similar products, causing confusion among customers. Plaintiff claims infringement and seeks injunction and damages. Defendant argues that the names are phonetically distinct and that they have used the mark in good faith for five years without objection. Both parties have produced sales figures and customer complaints. Court must decide likelihood of confusion.",
+    "level": 5,
+    "taken": false
+  },
+  {
+    "id": 30,
+    "title": "Labour Dispute – Wrongful Termination",
+    "facts": "Plaintiff was employed as a manager in Defendant's company for 8 years. He was terminated without notice, citing gross misconduct. Plaintiff claims the real reason was his union activities. He seeks reinstatement and back wages. Defendant contends that Plaintiff misappropriated company funds (₹50,000). The audit report is inconclusive. Court must determine if termination was justified.",
+    "level": 3,
+    "taken": false
+  },
+  {
+    "id": 31,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque dated 1st March. The cheque was returned for insufficient funds. Defendant claims the loan was a gift for a family wedding and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt and asks for extension. The court must determine whether a legally enforceable debt exists and if the cheque was issued for valid consideration.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 32,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12-month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 33,
+    "title": "Cheque Bounce (NI Act 138)",
+    "facts": "Plaintiff lent ₹1 lakh to Defendant on a post-dated cheque. The cheque was returned for insufficient funds. Defendant claims the loan was a gift and no repayment was promised. Plaintiff has WhatsApp messages where Defendant acknowledges the debt.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 34,
+    "title": "Construction Contract Delay",
+    "facts": "Plaintiff hired Defendant to build a house for ₹20 lakh with a 12-month deadline. Defendant delayed completion by 6 months, causing Plaintiff to incur extra rent of ₹1.5 lakh. Defendant claims the delay was due to unforeseen material shortages and bad weather, which are force majeure. There is no written force majeure clause in the agreement. Both parties have submitted invoices and weather reports. The court must decide if the delay is excusable and what compensation, if any, is due.",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 35,
+    "title": "Writ of Mandamus – Government Inaction",
+    "facts": "Petitioner applied for a passport renewal 6 months ago. The Passport Office (Respondent) has not processed it despite reminders and no deficiency in documents. Petitioner has travel plans abroad and faces loss of opportunity. Respondent cites internal delays and shortage of staff. The High Court must decide whether the inaction is arbitrary and if mandamus should issue to compel decision within a fixed time.",
+    "level": 5,
+    "taken": false
+  },
+  {
+    "id": 36,
+    "title": "Intellectual Property – Trademark Infringement",
+    "facts": "Plaintiff owns a registered trademark 'StarTech' for electronics. Defendant started using 'StarTec' for similar products, causing confusion among customers. Plaintiff claims infringement and seeks injunction and damages. Defendant argues that the names are phonetically distinct and that they have used the mark in good faith for five years without objection. Both parties have produced sales figures and customer complaints. Court must decide likelihood of confusion.",
+    "level": 5,
+    "taken": false
+  },
+  {
+    "id": 37,
+    "title": "Vehicle Accident (Motor Vehicles Act)",
+    "facts": "Plaintiff’s car was rear-ended by Defendant’s truck at a traffic signal. Plaintiff sustained whiplash and his car was damaged. Defendant claims the car unexpectedly reversed into the truck. There is no CCTV footage, but two eyewitnesses give conflicting accounts. Police report favours the plaintiff. The court must decide liability and compute compensation for injury and repair costs.",
+    "jurisdiction": "Motor Accident Claims Tribunal (MACT)",
+    "level": 2,
+    "taken": false
+  },
+  {
+    "id": 38,
+    "title": "Mobile Phone Sale Dispute",
+    "facts": "Ramesh sold his mobile phone to Suresh for ₹5,000. Suresh paid ₹2,000 and took the phone but now refuses to pay the remaining ₹3,000. Suresh claims the phone had a cracked screen that Ramesh hid. Both are friends and had no written agreement. Decide whether a valid contract exists and what remedy.",
+    "jurisdiction": "Junior Civil Judge Court",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 39,
+    "title": "Mobile Phone Sale Dispute",
+    "facts": "Ramesh sold his mobile phone to Suresh for ₹5,000. Suresh paid ₹2,000 and took the phone but now refuses to pay the remaining ₹3,000. Suresh claims the phone had a cracked screen that Ramesh hid. Both are friends and had no written agreement.",
+    "jurisdiction": "Junior Civil Judge Court",
+    "level": 1,
+    "taken": false
+  },
+  {
+    "id": 40,
+    "title": "Rent Increase Dispute",
+    "facts": "Tenant rented a house for 11 months at ₹10,000 per month. In the 6th month, Landlord demanded ₹15,000, saying the agreement allowed revision. The tenant says the rent was fixed. The written agreement only says 'rent is ₹10,000 per month'.",
+    "jurisdiction": "Junior Civil Judge Court",
+    "level": 1,
+    "taken": false
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "case": {
+      "id": 1,
+      "title": "\ud83d\udcf1 Mobile Phone Sale",
+      "facts": "Sold phone \u20b95000, paid \u20b92000, refuses \u20b93000",
+      "act": "Contract Act",
+      "level": 1
+    },
+    "plaintiff_id": 2,
+    "defendant_id": 1,
+    "plaintiff_name": "234",
+    "defendant_name": "456",
+    "court_level": 1,
+    "current_step": 3,
+    "completed_steps": [
+      1,
+      2
+    ],
+    "submissions": {
+      "1": {
+        "Plaintiff": "jkqedhusygdxoihgckhjhrgdhlidgfuichlrfhiigfoytfojuyhcoiufpozhfizhfuihdgfihfguidjhgche"
+      },
+      "2": {
+        "Defendant": "cg htgvt5yvywggt4rfvrgrtg5e"
+      },
+      "3": {},
+      "4": {},
+      "5": {},
+      "6": {},
+      "7": {}
+    },
+    "verdict": null,
+    "video_room_url": "https://meet.jit.si/aijury_f7011674"
+  }
+]

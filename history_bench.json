@@ -1,0 +1,30 @@
+[
+  {
+    "case_title": "Mobile Phone Sale Dispute",
+    "plaintiff_name": "123",
+    "defendant_name": "TestUser",
+    "verdict": "123",
+    "date": "2025-03-15"
+  },
+  {
+    "case_title": "Rent Increase Dispute",
+    "plaintiff_name": "OtherUser",
+    "defendant_name": "123",
+    "verdict": "123",
+    "date": "2025-04-02"
+  },
+  {
+    "case_title": "Mobile Phone Sale Dispute",
+    "plaintiff_name": "123",
+    "defendant_name": "TestUser",
+    "verdict": "123",
+    "date": "2025-03-15"
+  },
+  {
+    "case_title": "Rent Increase Dispute",
+    "plaintiff_name": "OtherUser",
+    "defendant_name": "123",
+    "verdict": "123",
+    "date": "2025-04-02"
+  }
+]

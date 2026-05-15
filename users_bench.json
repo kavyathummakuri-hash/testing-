@@ -1,0 +1,115 @@
+{
+  "123": {
+    "password": "12345678",
+    "level": 1,
+    "score": 50,
+    "wins": 0,
+    "losses": 0,
+    "id": 1,
+    "avatar": "⚖️"
+  },
+  "234": {
+    "password": "12345678",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 2,
+    "avatar": "👨‍⚖️"
+  },
+  "098": {
+    "password": "12345678",
+    "full_name": "098",
+    "role": "professor",
+    "level": 0,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 3,
+    "avatar": "0"
+  },
+  "089": {
+    "password": "098",
+    "full_name": "098",
+    "role": "professor",
+    "level": 0,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 4,
+    "avatar": "0",
+    "trn": "TCH-BKYY2181"
+  },
+  "000": {
+    "password": "098",
+    "full_name": "098",
+    "role": "professor",
+    "level": 0,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 5,
+    "avatar": "0",
+    "trn": "TCH-JQRG1593"
+  },
+  "1": {
+    "password": "1",
+    "full_name": "sahasra",
+    "role": "student",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 6,
+    "avatar": "S",
+    "linked_trn": "TCH-JQRG1593"
+  },
+  "sahasra": {
+    "password": "1",
+    "full_name": "sahasra",
+    "role": "student",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 7,
+    "avatar": "S",
+    "linked_trn": "TCH-JQRG1593"
+  },
+  "baghee": {
+    "password": "1",
+    "full_name": "Hima ",
+    "role": "student",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 8,
+    "avatar": "H",
+    "linked_trn": "TCH-JQRG1593"
+  },
+  "Lahari": {
+    "password": "1",
+    "full_name": "Lahari",
+    "role": "student",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 9,
+    "avatar": "L",
+    "linked_trn": "TCH-JQRG1593"
+  },
+  "7": {
+    "password": "1",
+    "full_name": "SAILESH",
+    "role": "student",
+    "level": 1,
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "id": 10,
+    "avatar": "S",
+    "linked_trn": "TCH-JQRG1593"
+  }
+}
